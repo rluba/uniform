@@ -60,13 +60,7 @@ See [compile.jai](./compile.jai) and [match.jai](./match.jai) for additional opt
 Running the tests requires the [`stubborn` module](https://github.com/rluba/stubborn).
 It’s already included as a submodule, but don’t forget the usual git submodule shenanigans to fetch it.
 
-Compile with `<compiler> first.jai -- test`, then run the `test` binary.
-(The tests should run at compile-time but this is currently broken in the compiler.)
-
-## Compiling the library
-
-If you want to compile the library (even though it doesn’t produce any binary),
-you need the [`ctags` module](https://github.com/rluba/jai-ctags) _in your main jai folder_.
+Compile with `<compiler> first.jai - test` to compile & run the tests.
 
 ## License
 
